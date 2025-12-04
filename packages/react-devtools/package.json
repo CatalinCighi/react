@@ -23,10 +23,10 @@
     "start": "node bin.js"
   },
   "dependencies": {
-    "cross-spawn": "^5.0.1",
-    "electron": "^23.1.2",
-    "ip": "^1.1.4",
-    "minimist": "^1.2.3",
+    "cross-spawn": "^6.0.6",
+    "electron": "^35.7.5",
+    "ip": "^2.0.1",
+    "minimist": "^1.2.6",
     "react-devtools-core": "5.1.0",
     "update-notifier": "^2.1.0"
   }
